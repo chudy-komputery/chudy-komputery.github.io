@@ -1,1 +1,2 @@
-# kir1234-foracc.github.io
+# STRONA STWORZONA Z PASJI
+to jest fajna stronka :)

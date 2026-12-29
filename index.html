@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHUDY KOMPUTERY</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #d8c8a9;
+    color: #302316;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 14px;
+}
+
+a {
+    color: #70421f;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #a45b20;
+    text-decoration: underline;
+}
+
+header {
+    background: #382518;
+    color: #f4e8d0;
+    padding: 28px 20px;
+    border-bottom: 5px solid #9a6a3d;
+}
+
+.header-inner {
+    max-width: 1150px;
+    margin: auto;
+}
+
+header h1 {
+    margin: 0;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 34px;
+    letter-spacing: 2px;
+}
+
+header p {
+    margin: 8px 0 0;
+    color: #d9c3a2;
+}
+
+nav {
+    background: #68452b;
+    border-bottom: 3px solid #392719;
+}
+
+.nav-inner {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    padding: 14px 20px;
+    color: #fff0d9;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a.active {
+    background: #91643d;
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    max-width: 1150px;
+    margin: 25px auto;
+    padding: 0 12px;
+    display: grid;
+    grid-template-columns: 245px 1fr;
+    gap: 20px;
+}
+
+.sidebar {
+    min-width: 0;
+}
+
+.sidebox {
+    background: #f0e4cb;
+    border: 1px solid #b69a72;
+    margin-bottom: 18px;
+}
+
+.sidebox h3 {
+    margin: 0;
+    padding: 11px;
+    background: #765033;
+    color: #fff0d9;
+    font-size: 14px;
+    border-bottom: 2px solid #4a301e;
+}
+
+.sidebox-content {
+    padding: 12px;
+    line-height: 1.8;
+}
+
+.sidebox-content a {
+    display: block;
+    border-bottom: 1px dotted #b9a17f;
+    padding: 4px 0;
+}
+
+main {
+    background: #f5ecd9;
+    border: 1px solid #b69a72;
+    padding: 24px;
+    min-height: 450px;
+    min-width: 0;
+}
+
+h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #a17b51;
+    color: #54351f;
+    font-size: 25px;
+}
+
+h3 {
+    color: #654326;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.welcome {
+    background: #e9d9ba;
+    border: 1px solid #c5a77c;
+    padding: 18px;
+    margin-bottom: 22px;
+}
+
+.article-card {
+    background: #eee0c4;
+    border: 1px solid #c2a47a;
+    padding: 17px;
+    margin-bottom: 15px;
+}
+
+.article-card h3 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.article-card p {
+    margin-bottom: 12px;
+}
+
+.read-more {
+    display: inline-block;
+    background: #765033;
+    color: #fff0d9;
+    padding: 9px 14px;
+    font-weight: bold;
+}
+
+.read-more:hover {
+    background: #946743;
+    color: white;
+    text-decoration: none;
+}
+
+.article-meta {
+    color: #806b50;
+    font-size: 12px;
+    margin-top: -5px;
+    margin-bottom: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+footer {
+    background: #382518;
+    color: #d9c3a2;
+    text-align: center;
+    padding: 22px;
+    margin-top: 30px;
+    border-top: 5px solid #9a6a3d;
+    font-size: 12px;
+}
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+@media (max-width: 700px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        padding: 12px;
+    }
+
+    main {
+        padding: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-inner">
+        <h1>CHUDY KOMPUTERY</h1>
+        <p>Komputery, stare systemy, gry i historia informatyki</p>
+    </div>
+</header>
+
+<nav>
+    <div class="nav-inner">
+        <a href="#home" data-page="home">Strona główna</a>
+        <a href="#artykuly" data-page="artykuly">Artykuły</a>
+        <a href="#onas" data-page="onas">O nas</a>
+    </div>
+</nav>
+
+<div class="container">
+
+    <aside class="sidebar">
+
+        <div class="sidebox">
+            <h3>MENU</h3>
+            <div class="sidebox-content">
+                <a href="#home">Strona główna</a>
+                <a href="#artykuly">Artykuły</a>
+                <a href="#onas">O nas</a>
+            </div>
+        </div>
+
+        <div class="sidebox">
+            <h3>O PORTALU</h3>
+            <div class="sidebox-content">
+                CHUDY KOMPUTERY to miejsce poświęcone komputerom,
+                starym systemom operacyjnym i technologii.
+            </div>
+        </div>
+
+        <div class="sidebox">
+            <h3>ARTYKUŁY</h3>
+            <div class="sidebox-content">
+                <a href="#pcet-ze-smietnika">PC-et ze śmietnika</a>
+                <a href="#doom">DOOM</a>
+            </div>
+        </div>
+
+    </aside>
+
+    <main id="content">
+
+        <!-- STRONA GŁÓWNA -->
+        <section id="page-home" class="page">
+            <h2>Witaj na CHUDY KOMPUTERY!</h2>
+
+            <div class="welcome">
+                <h3>Witamy w naszym komputerowym świecie!</h3>
+                <p>
+                    Znajdziesz tutaj artykuły o komputerach, systemach operacyjnych,
+                    grach komputerowych oraz historii informatyki.
+                </p>
+                <p>
+                    Rozgość się i odkrywaj świat technologii!
+                </p>
+            </div>
+
+            <h2>Najnowsze artykuły</h2>
+
+            <div class="article-card">
+                <h3>PC-et ze śmietnika</h3>
+                <p>
+                    Historia ratowania starego komputera i przywracania go do życia.
+                </p>
+                <a class="read-more" href="#pcet-ze-smietnika">Czytaj artykuł »</a>
+            </div>
+
+            <div class="article-card">
+                <h3>DOOM</h3>
+                <p>
+                    Legendarna seria gier, która na zawsze zmieniła świat FPS-ów.
+                </p>
+                <a class="read-more" href="#doom">Czytaj artykuł »</a>
+            </div>
+        </section>
+
+        <!-- LISTA ARTYKUŁÓW -->
+        <section id="page-artykuly" class="page">
+            <h2>Artykuły</h2>
+
+            <p>
+                Witaj w dziale artykułów CHUDY KOMPUTERY.
+                Wybierz interesujący Cię temat.
+            </p>
+
+            <div class="article-card">
+                <h3>PC-et ze śmietnika</h3>
+                <p>
+                    Jak dać drugie życie staremu komputerowi?
+                </p>
+                <a class="read-more" href="#pcet-ze-smietnika">Czytaj artykuł »</a>
+            </div>
+
+            <div class="article-card">
+                <h3>DOOM</h3>
+                <p>
+                    Historia jednej z najbardziej kultowych serii gier komputerowych.
+                </p>
+                <a class="read-more" href="#doom">Czytaj artykuł »</a>
+            </div>
+        </section>
+
+        <!-- O NAS -->
+        <section id="page-onas" class="page">
+            <h2>O nas</h2>
+
+            <p>
+                CHUDY KOMPUTERY to niezależny projekt poświęcony komputerom,
+                informatyce, starym systemom operacyjnym i grom.
+            </p>
+
+            <p>
+                Naszym celem jest pokazywanie ciekawostek ze świata technologii,
+                opisywanie starych komputerów i przypominanie klasycznych gier.
+            </p>
+
+            <p>
+                Strona jest tworzona z pasji do komputerów i starej technologii.
+            </p>
+        </section>
+
+        <!-- ARTYKUŁ: PC-ET ZE ŚMIETNIKA -->
+        <section id="page-pcet-ze-smietnika" class="page">
+            <h2>PC-et ze śmietnika</h2>
+            <div class="article-meta">Kategoria: Sprzęt komputerowy</div>
+
+            <p>
+                Od komputera który zamulal mocniej niz komputer twojego dziadka
+                do komputera który nadaje sie do codziennego uzytku.
+            </p>
+
+            <p>
+                A dokładniej dzisiaj bedziemy rozmawiac o starym dellu latidude.
+            </p>
+
+            <p>
+                Ktoregos dnia znalazlem komputer bardzo ciekawy poniewaz della latidude dziwnego.
+                no i dla smiechu wyjąłem z niego baterie i okazalo sie ze tam jest kod na windowsa 7,
+                no i przez to postanowilem ze pobiore na nim windowsa 7 pro, ale najpierw postanowilem
+                go przeczyścić wiec go rozkrecam otwieram a tam patrze TYLE BRUDU ZE SZKODA GADAC WIECEJ PIACHU
+                NIŻ NA PLAŻY. Przeczyścilem ten komputer i posprawdzalem i on ma intel centrino advanced n wlan
+                i ma 8 gb ram. Ma on tez procesor ktory ma bardzo slabo postawioną paste termoprzewodzącą.
+                No i jak juz poczyscilem to pobralem win7 z ktorym bylo duzo problemow ale na końcu sie udalo zainstalowac.
+                No i co zainstalowalem i pobralem cs1.6 no bo bez csa i purble place'a nie ma win7 😂.
+                no i cs1.6 smiga w 30 fps ale moze dla tego bo nie pobralem sterownikow do zintegrowanej karty
+                a purble place smiga supeeeeer scerze jestem zadowolony ze znalazlem tego kompa.
+            </p>
+
+            <a class="back-link" href="#artykuly">« Powrót do artykułów</a>
+        </section>
+
+        <!-- ARTYKUŁ: DOOM - klasyk lat 90 -->
+        <section id="page-doom" class="page">
+            <h2>DOOM</h2>
+            <div class="article-meta">Kategoria: Gry komputerowe</div>
+
+            <p>
+                Tutaj znajduje się treść artykułu „DOOM”.
+                Możesz ją zmienić, edytując ten fragment kodu HTML.
+            </p>
+
+            <p>
+                Możesz dodawać kolejne akapity, zdjęcia, nagłówki i inne elementy HTML.
+            </p>
+
+            <a class="back-link" href="#artykuly">« Powrót do artykułów</a>
+        </section>
+
+    </main>
+</div>
+
+<footer>
+    CHUDY KOMPUTERY &copy; 2026
+    <br>
+    Wszystkie prawa zastrzeżone.
+</footer>
+
+<script>
+(function () {
+    const allowedPages = [
+        "home",
+        "artykuly",
+        "onas",
+        "pcet-ze-smietnika",
+        "doom"
+    ];
+
+    function showPage() {
+        let page = window.location.hash.slice(1);
+
+        if (!allowedPages.includes(page)) {
+            page = "home";
+        }
+
+        document.querySelectorAll("#content .page").forEach(function(section) {
+            section.classList.remove("active");
+        });
+
+        const selectedPage = document.getElementById("page-" + page);
+
+        if (selectedPage) {
+            selectedPage.classList.add("active");
+        }
+
+        document.querySelectorAll("nav a[data-page]").forEach(function(link) {
+            link.classList.toggle("active", link.dataset.page === page);
+        });
+
+        window.scrollTo(0, 0);
+    }
+
+    document.addEventListener("click", function(event) {
+        const link = event.target.closest('a[href^="#"]');
+
+        if (!link) return;
+
+        const destination = link.getAttribute("href");
+
+        if (!destination || destination === "#") return;
+
+        event.preventDefault();
+
+        if (window.location.hash === destination) {
+            showPage();
+        } else {
+            window.location.hash = destination;
+        }
+    });
+
+    window.addEventListener("hashchange", showPage);
+
+    showPage();
+})();
+</script>
+
+</body>
+</html>

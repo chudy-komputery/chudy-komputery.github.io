@@ -50,10 +50,10 @@
 <p id="account-error" role="status"></p></div>
 </div></div>
 <div class="sidebox hidden" id="admin-panel">
-<h3>ADMINISTRATOR</h3>
+<h3>ADMIN PANEL</h3>
 <div class="sidebox-content">
 <p>Panel zarządzania artykułami.</p>
-<button type="button" id="new-article-btn">＋ Dodaj artykuł</button>
+<button type="button" id="new-article-btn">＋ zrób nowy artykuł</button>
 <div id="admin-article-list">Ładowanie...</div>
 </div></div>
 </aside><main id="content"><!-- STRONA GŁÓWNA --><section id="page-home" class="page"><h2>Witaj na CHUDY KOMPUTERY!</h2><div class="welcome"><h3>Witamy w naszym komputerowym świecie!</h3><p>
@@ -132,7 +132,7 @@
 <a href="#artykuly" class="back-link">« Powrót do artykułów</a>
 </section>
 <div id="article-editor" class="admin-editor hidden">
-<h2 id="article-editor-heading">Dodaj artykuł</h2>
+<h2 id="article-editor-heading">zrób artykuł</h2>
 <label for="article-title">Tytuł</label>
 <input id="article-title" maxlength="100" placeholder="Np. Mój stary komputer">
 <label for="article-description">Krótki opis</label>
@@ -143,11 +143,11 @@
 <textarea id="article-content" rows="12" maxlength="30000" placeholder="Napisz artykuł..."></textarea>
 <label for="article-status">Status</label>
 <select id="article-status">
-<option value="draft">Szkic (niewidoczny publicznie)</option>
-<option value="published">Opublikowany (widoczny na stronie)</option>
+<option value="draft">nie opublikowany</option>
+<option value="published">OPUBLIKOWANY</option>
 </select>
 <p id="article-editor-error" role="status"></p>
-<button type="button" id="save-article-btn">Zapisz artykuł</button>
+<button type="button" id="save-article-btn">zapisz artykuł</button>
 <button type="button" class="secondary" id="cancel-article-btn">Anuluj</button>
 <input type="hidden" id="article-edit-id">
 </div>
